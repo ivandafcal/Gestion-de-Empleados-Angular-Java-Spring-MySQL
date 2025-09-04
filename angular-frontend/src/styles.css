@@ -1,0 +1,28 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* el contenedor principal crece y empuja el footer abajo */
+main {
+  flex: 1 0 auto;
+}
+
+/* footer normal, sin fixed; con padding en lugar de height fija */
+.footer {
+  margin-top: auto;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #1071d3;
+  color: #f8f9fa;
+  text-align: center;
+  padding: 0.5rem 1rem;
+}

@@ -1,0 +1,26 @@
+<div class="col-md-6 offset-md-3">
+<h3> Update Employee </h3>
+<form (ngSubmit)="onSubmit()">
+
+  <div class="form-group">
+    <label for="firstName">First Name:</label>
+    <input type="text" class="form-control" id="firstName" 
+    placeholder="Enter first name" [(ngModel)]="employee.firstName" name="firstName">
+  </div>
+
+  <div class="form-group">
+    <label for="lastName">Last Name:</label>
+    <input type="text" class="form-control" id="lastName" placeholder="Enter last name" 
+    [(ngModel)]="employee.lastname" name="lastName">
+  </div>
+
+  <div class="form-group">
+    <label for="email">Email:</label>
+    <input type="email" class="form-control" id="email" placeholder="Enter email" 
+    [(ngModel)]="employee.emailId" name="email">
+  </div>
+
+  <button type="submit" class="btn btn-success">Update</button>
+  <button type="button" class="btn btn-danger" (click)="goToEmployeeList()">Cancel</button>
+</form>
+</div>
